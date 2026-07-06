@@ -1,0 +1,17 @@
+# Vom Installer generiert — nicht versionieren
+frappe-bench/
+development/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# Sensible Daten
+apps.json
