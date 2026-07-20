@@ -21,7 +21,8 @@
           }
         },
         "terminal.integrated.defaultProfile.linux": "frappe bash",
-        "debug.node.autoAttach": "disabled",
+        "git.repositoryScanMaxDepth": 4,
+	"debug.node.autoAttach": "disabled",
         "sqltools.connections": [
           {
             "mysqlOptions": {
